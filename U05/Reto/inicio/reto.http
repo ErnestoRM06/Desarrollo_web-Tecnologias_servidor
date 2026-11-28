@@ -1,0 +1,35 @@
+@baseUrl = http://localhost:8080/api/v1
+
+### Crear alumno 1 con estatus ACTIVO
+POST {{baseUrl}}/alumnos
+Content-Type: application/json
+
+{"matricula":"A001","nombre":"Ada Lovelace","correo":"ada@universidad.mx"}
+
+### Crear alumno 2 con estatus ACTIVO
+POST {{baseUrl}}/alumnos
+Content-Type: application/json
+
+{"matricula":"A002","nombre":"Ana Rodriguez","correo":"ana@universidad.mx"}
+
+### Crear alumno 1 con estatus BAJA
+POST {{baseUrl}}/alumnos/BAJA
+Content-Type: application/json
+
+{"matricula":"A003","nombre":"Leon Reyes","correo":"leon@universidad.mx"}
+
+### Crear alumno 2 con estatus BAJA
+POST {{baseUrl}}/alumnos/BAJA
+Content-Type: application/json
+
+{"matricula":"A004","nombre":"Juan Perez","correo":"juan@universidad.mx"}
+
+
+### Listar alumnos en general
+GET {{baseUrl}}/alumnos
+
+### Listar alumnos con estatus ACTIVO
+GET {{baseUrl}}/alumnos?estatus=ACTIVO
+
+### Listar alumnos con estatus BAJA
+GET {{baseUrl}}/alumnos?estatus=BAJA
